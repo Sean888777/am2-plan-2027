@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AM2.0 高資產專區｜傳承規劃</title>
+<style>
+:root { --navy:#002B49; --blue:#0473EA; --green:#0A7B5A; --red:#C0392B; --ink:#1B2B3A; --mute:#5E6E7C; --card:#F3F6F9; --line:#DCE3EA; }
+* { box-sizing:border-box; margin:0; padding:0; }
+html { scroll-snap-type:y mandatory; scrollbar-width:none; } ::-webkit-scrollbar { display:none; }
+body { background:#fff; color:var(--ink); font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif; }
+section { height:100vh; scroll-snap-align:start; position:relative; background:#fff; overflow:hidden; }
+.stage { position:absolute; left:50%; top:50%; width:1366px; height:768px; transform:translate(-50%,-50%) scale(var(--s,1)); display:flex; align-items:center; justify-content:center; padding:30.7px 82px; }
+section::before { content:""; position:absolute; left:0; top:0; bottom:0; width:10px; background:linear-gradient(var(--navy) 0 75%, #38D200 75% 100%); }
+.wrap { width:100%; max-width:1200px; }
+.eyebrow { font-size:18px; letter-spacing:.22em; color:var(--blue); font-weight:800; margin-bottom:12px; }
+h1 { font-size:clamp(48px,95.6px,92px); line-height:1.15; font-weight:900; color:var(--navy); }
+h2 { font-size:clamp(32px,54.6px,54px); line-height:1.3; font-weight:900; margin-bottom:23.0px; color:var(--navy); }
+h2 em { font-style:normal; color:var(--red); } h2 b { color:var(--green); }
+.huge { font-size:clamp(72px,min(150.3px,138.2px),150px); font-weight:900; line-height:1; letter-spacing:-.02em; }
+.huge small { font-size:.35em; font-weight:700; margin-left:8px; }
+.red { color:var(--red); } .grn { color:var(--green); } .mute { color:var(--mute); } .blu { color:var(--blue); }
+.sub { font-size:clamp(22px,32.8px,32px); color:var(--mute); margin-top:24px; line-height:1.5; }
+p { font-size:clamp(22px,28.7px,28px); line-height:1.6; }
+.foot { font-size:15px; color:#7A8894; margin-top:12.3px; line-height:1.6; }
+.row { display:flex; gap:22px; } .row > * { flex:1; }
+.card { background:var(--card); border-radius:16px; padding:24px 28px; border-top:5px solid var(--blue); }
+.card.g { border-top-color:var(--green); } .card.n { border-top-color:var(--navy); }
+.card .k { font-size:20px; color:var(--mute); font-weight:700; }
+.card .v { font-size:clamp(36px,57.4px,56px); font-weight:900; margin-top:6px; line-height:1.15; color:var(--navy); }
+.card .d { font-size:19px; color:#3C4A56; margin-top:8px; line-height:1.5; }
+.law { background:#EEF5FC; border-left:6px solid var(--blue); padding:16px 22px; border-radius:8px; font-size:clamp(19px,26.0px,24px); line-height:1.5; margin-bottom:12px; color:var(--navy); font-weight:700; }
+.law small { display:block; font-size:16px; color:var(--mute); margin-top:4px; font-weight:400; }
+.chart { display:block; margin:0 auto; height:307.2px; width:auto; max-width:100%; }
+.chart.L { height:399.4px; } .chart.P { height:384.0px; } .chart.m { height:337.9px; }
+.legend { display:flex; gap:28px; justify-content:flex-end; font-size:19px; color:#3C4A56; margin-bottom:6px; }
+.legend i { display:inline-block; width:18px; height:18px; border-radius:3px; vertical-align:-3px; margin-right:8px; }
+.flow { display:flex; gap:14px; align-items:center; margin:11.5px 0 19.2px; }
+.flow .n { flex:1; background:var(--card); border-radius:14px; padding:18px; text-align:center; font-size:24px; font-weight:800; line-height:1.4; color:var(--navy); }
+.flow .n span { display:block; font-size:18px; font-weight:400; color:var(--mute); margin-top:4px; }
+.flow .a { font-size:40px; color:var(--blue); font-weight:900; }
+table.cmp { width:100%; border-collapse:collapse; }
+table.cmp th { font-size:20px; color:var(--mute); text-align:left; padding:10px 14px; border-bottom:2px solid var(--navy); }
+table.cmp td { font-size:clamp(20px,28.7px,28px); padding:11px 14px; border-bottom:1px solid var(--line); font-weight:700; color:var(--navy); }
+table.cmp tr.hl td { background:#EAF6F0; font-size:clamp(22px,32.8px,32px); font-weight:900; }
+table.cmp td.red { color:var(--red); } table.cmp td.grn { color:var(--green); }
+table.tot td { padding:9px 14px; font-size:clamp(19px,26.0px,25px); } table.tot tr.hl td { font-size:clamp(21px,28.7px,28px); } 
+table.lay td { font-size:clamp(18px,24.6px,24px); padding:9px 12px; } table.lay th { font-size:17px; }
+table.lay tr.hl td { font-size:clamp(19px,26.0px,25px); }
+.steps { display:flex; gap:18px; align-items:stretch; }
+.step { flex:1; border-radius:18px; padding:28px 30px; background:var(--card); }
+.step .no { display:inline-block; font-size:16px; font-weight:800; letter-spacing:.15em; color:#fff; background:var(--navy); padding:4px 12px; border-radius:20px; }
+.step.s2 .no { background:var(--green); }
+.step .t { font-size:clamp(26px,38.2px,36px); font-weight:900; color:var(--navy); margin:14px 0 10px; line-height:1.3; }
+.step .d { font-size:20px; color:#3C4A56; line-height:1.6; }
+.step .d small { display:block; font-size:15px; color:var(--mute); margin-top:8px; }
+.arrow { display:flex; align-items:center; font-size:48px; color:var(--blue); font-weight:900; }
+.banner { margin-top:23.0px; background:var(--navy); color:#fff; border-radius:14px; padding:20px 28px; font-size:clamp(22px,31.4px,30px); font-weight:800; }
+.banner b { color:#7CE35A; }
+.am { display:grid; grid-template-columns:1fr 1.25fr; gap:40px; align-items:center; }
+.rate { background:linear-gradient(160deg,#F2F7FD 0%,#E3EEFA 100%); border:2px solid #CFE0F3; border-radius:24px; padding:44px 40px; text-align:center; position:relative; overflow:hidden; }
+.rate::after { content:""; position:absolute; left:40px; right:40px; bottom:0; height:6px; border-radius:6px 6px 0 0; background:linear-gradient(90deg,var(--blue) 0 75%,#38D200 75% 100%); }
+.rate .k { font-size:22px; color:var(--blue); font-weight:800; letter-spacing:.12em; }
+.rate .v { font-size:clamp(110px,177.6px,170px); font-weight:900; line-height:1; margin:14px 0 12px; color:var(--navy); letter-spacing:-.03em; }
+.rate .d { font-size:19px; color:#3C4A56; line-height:1.6; }
+.assets { display:grid; grid-template-columns:1fr 1fr; gap:20px; }
+.asset { border:2px solid var(--line); border-radius:18px; padding:34px 26px; display:flex; gap:16px; align-items:center; }
+.asset .ic { width:66px; height:66px; border-radius:50%; background:#EEF5FC; color:var(--blue); font-size:28px; font-weight:900; display:flex; align-items:center; justify-content:center; flex:none; }
+.asset .t { font-size:32px; font-weight:900; color:var(--navy); }
+.asset .d { font-size:19px; color:var(--mute); margin-top:2px; }
+.asset.p { border-color:var(--green); } .asset.p .ic { background:#EAF6F0; color:var(--green); }
+.sm .card { padding:14px 24px; } .sm .card .v { font-size:clamp(34px,49.2px,46px); } .sm .card .d { font-size:17px; margin-top:4px; }
+table.tot td.sv { text-align:left; }
+.save { position:relative; display:inline-block; background:#EAF6F0; color:var(--green); font-size:.78em; font-weight:900; padding:4px 26px 4px 14px; margin-right:18px; width:180px; box-sizing:border-box; clip-path:polygon(0 0,calc(100% - 16px) 0,100% 50%,calc(100% - 16px) 100%,0 100%); vertical-align:2px; }
+.spc { display:inline-block; width:198px; }
+.pg { position:absolute; right:41.0px; bottom:18px; font-size:14px; color:#9AA8B4; letter-spacing:.1em; }
+@media print { html { scroll-snap-type:none; } section { page-break-after:always; } }
+
+table.tot td { text-align:center; } table.tot td:first-child, table.tot th:first-child { text-align:left; } table.tot th { text-align:center; }
+table.tot .save { background:#D3EEDF; width:auto; margin:0; font-size:17px; padding:5px 24px 5px 12px; }
+.prog { position:fixed; left:0; bottom:0; height:4px; background:linear-gradient(90deg,#0473EA,#38D200); width:0; z-index:20; transition:width .5s ease; }
+@media (prefers-reduced-motion: no-preference) {
+  .anim { opacity:0; transform:translateY(26px); transition:opacity .7s ease, transform .8s cubic-bezier(.2,.8,.2,1); }
+  section.in .anim { opacity:1; transform:none; }
+  rect.gb { transform-box:fill-box; transform-origin:50% 100%; transform:scaleY(0); transition:transform 1s cubic-bezier(.2,.8,.2,1); }
+  section.in rect.gb { transform:scaleY(1); }
+  text.bt { opacity:0; transition:opacity .5s ease; }
+  section.in text.bt { opacity:1; }
+  .save { transform-origin:left center; }
+}
+@media print { .anim, text.bt { opacity:1 !important; transform:none !important; } rect.gb { transform:none !important; } .stage { transform:none; position:relative; left:0; top:0; } }
+</style></head><body>
+
+<section><div class="stage"><div class="wrap">
+  <div class="eyebrow">AM2.0 高資產專區 ‧ 傳承規劃</div>
+  <h1>一筆錢，<br>做兩件事</h1>
+  <div class="sub">替孩子準備好傳承，也替自己創造被動收益</div>
+</div><div class="pg">01</div></div></section>
+
+<section><div class="stage"><div class="wrap">
+  <div class="eyebrow">如果今天發生</div>
+  <h2>5 億的資產，下一代要先繳</h2>
+  <div class="huge red"><span class="cnt">8,709</span><small>萬</small></div>
+  <p class="mute" style="margin-top:23.0px;">而且要在核定後 2 個月內，用現金繳清。</p>
+  <div class="foot">試算：遺產總額 5 億元，扣除免稅額 1,492 萬、配偶 553 萬、子女 56 萬、喪葬費 138 萬，依遺產及贈與稅法第 13 條累進稅率計算（最高 20%）。</div>
+</div><div class="pg">02</div></div></section>
+
+<section><div class="stage"><div class="wrap">
+  <div class="eyebrow">時間會把稅放大</div>
+  <h2>資產每年長 3%，以 85 歲估算，<br>同一筆稅變成 <em>2.16 億</em></h2>
+  <div class="legend"><span><i style="background:#0473EA"></i>資產（億）</span><span><i style="background:#C0392B"></i>遺產稅（億）</span></div>
+  <svg viewBox="0 0 1000 480" class="chart L"><line x1="0" x2="1000" y1="400" y2="400" stroke="#C9D3DC" stroke-width="2"/><rect x="34" y="260" width="62" height="140" rx="5" class="gb" style="transition-delay:0.35s" fill="#0473EA"/><text x="65" y="248" font-size="30" font-weight="800" fill="#002B49" text-anchor="middle" class="bt" style="transition-delay:0.85s">5.00</text><rect x="104" y="376" width="62" height="24" rx="5" class="gb" style="transition-delay:0.40s" fill="#C0392B"/><text x="135" y="364" font-size="30" font-weight="800" fill="#002B49" text-anchor="middle" class="bt" style="transition-delay:0.90s">0.87</text><text x="100" y="432" font-size="28" font-weight="700" fill="#1B2B3A" text-anchor="middle">今天</text><text x="100" y="474" font-size="22" font-weight="800" fill="#5E6E7C" text-anchor="middle">57 歲</text><rect x="234" y="228" width="62" height="172" rx="5" class="gb" style="transition-delay:0.48s" fill="#0473EA"/><text x="265" y="216" font-size="30" font-weight="800" fill="#002B49" text-anchor="middle" class="bt" style="transition-delay:0.98s">6.15</text><rect x="304" y="369" width="62" height="31" rx="5" class="gb" style="transition-delay:0.53s" fill="#C0392B"/><text x="335" y="357" font-size="30" font-weight="800" fill="#002B49" text-anchor="middle" class="bt" style="transition-delay:1.03s">1.10</text><text x="300" y="432" font-size="28" font-weight="700" fill="#1B2B3A" text-anchor="middle">7 年後</text><text x="300" y="474" font-size="22" font-weight="800" fill="#5E6E7C" text-anchor="middle">64 歲</text><rect x="434" y="188" width="62" height="212" rx="5" class="gb" style="transition-delay:0.61s" fill="#0473EA"/><text x="465" y="176" font-size="30" font-weight="800" fill="#002B49" text-anchor="middle" class="bt" style="transition-delay:1.11s">7.56</text><rect x="504" y="361" width="62" height="39" rx="5" class="gb" style="transition-delay:0.66s" fill="#C0392B"/><text x="535" y="349" font-size="30" font-weight="800" fill="#002B49" text-anchor="middle" class="bt" style="transition-delay:1.16s">1.38</text><text x="500" y="432" font-size="28" font-weight="700" fill="#1B2B3A" text-anchor="middle">14 年後</text><text x="500" y="474" font-size="22" font-weight="800" fill="#5E6E7C" text-anchor="middle">71 歲</text><rect x="634" y="140" width="62" height="260" rx="5" class="gb" style="transition-delay:0.74s" fill="#0473EA"/><text x="665" y="128" font-size="30" font-weight="800" fill="#002B49" text-anchor="middle" class="bt" style="transition-delay:1.24s">9.30</text><rect x="704" y="352" width="62" height="48" rx="5" class="gb" style="transition-delay:0.79s" fill="#C0392B"/><text x="735" y="340" font-size="30" font-weight="800" fill="#002B49" text-anchor="middle" class="bt" style="transition-delay:1.29s">1.73</text><text x="700" y="432" font-size="28" font-weight="700" fill="#1B2B3A" text-anchor="middle">21 年後</text><text x="700" y="474" font-size="22" font-weight="800" fill="#5E6E7C" text-anchor="middle">78 歲</text><rect x="834" y="80" width="62" height="320" rx="5" class="gb" style="transition-delay:0.87s" fill="#0473EA"/><text x="865" y="68" font-size="30" font-weight="800" fill="#002B49" text-anchor="middle" class="bt" style="transition-delay:1.37s">11.44</text><rect x="904" y="340" width="62" height="60" rx="5" class="gb" style="transition-delay:0.92s" fill="#C0392B"/><text x="935" y="328" font-size="30" font-weight="800" fill="#002B49" text-anchor="middle" class="bt" style="transition-delay:1.42s">2.16</text><text x="900" y="432" font-size="28" font-weight="700" fill="#1B2B3A" text-anchor="middle">28 年後</text><text x="900" y="474" font-size="22" font-weight="800" fill="#5E6E7C" text-anchor="middle">85 歲</text></svg>
+</div><div class="pg">03</div></div></section>
+
+<section><div class="stage"><div class="wrap">
+  <div class="eyebrow">兩個步驟</div>
+  <h2>先把錢放進保單；<br>現金少了沒安全感，<b>用槓桿把資金找回來</b></h2>
+  <div class="steps">
+    <div class="step"><span class="no">STEP 1</span><div class="t">替孩子準備的錢，<br>先放進保單</div>
+      <div class="d">保險金直接給孩子，不計入遺產。<small>保險法第 112 條；遺產及贈與稅法第 16 條第 9 款</small></div></div>
+    <div class="arrow">→</div>
+    <div class="step s2"><span class="no">STEP 2</span><div class="t">合理運用槓桿，<br>讓資金更高效</div>
+      <div class="d">投資部位在 AM2.0 質押，以 2% 的成本借款，投入 5% 的配息資產。<small>部位不必賣掉，現金流反而變多</small></div></div>
+  </div>
+</div><div class="pg">04</div></div></section>
+
+<section><div class="stage"><div class="wrap">
+  <div class="eyebrow">AM2.0 高資產專區</div>
+  <h2>什麼都能借，<b>借得又便宜</b></h2>
+  <div class="am">
+    <div class="rate"><div class="k">台幣借款利率</div><div class="v"><span class="cnt">2</span>%</div><div class="d">借得越便宜，<br>多出來的收益越多</div></div>
+    <div class="assets">
+      <div class="asset"><div class="ic">基</div><div><div class="t">基金</div><div class="d">債券型基金最高 85%</div></div></div>
+      <div class="asset"><div class="ic">債</div><div><div class="t">債券</div><div class="d">海外債券可質押</div></div></div>
+      <div class="asset"><div class="ic">股</div><div><div class="t">股票・ETF</div><div class="d">金融資產組合融資</div></div></div>
+      <div class="asset p"><div class="ic">保</div><div><div class="t">保單</div><div class="d">保費融資 6 成</div></div></div>
+    </div>
+  </div>
+  <div class="foot">成數與利率依銀行審核及市場狀況調整，以實際核貸條件為準。</div>
+</div><div class="pg">05</div></div></section>
+
+<section><div class="stage"><div class="wrap">
+  <div class="eyebrow">規劃一 ‧ 保費融資</div>
+  <h2>用 2% 的成本，<b>把保障放大到 9.5 倍</b></h2>
+  <div class="row" style="margin-bottom:9.2px;">
+    <div class="card n" style="padding:16px 24px;"><div class="k">您出</div><div class="v" style="font-size:42px;">40 萬美元</div></div>
+    <div class="card" style="padding:16px 24px;"><div class="k">銀行出（年息 2%）</div><div class="v" style="font-size:42px;">60 萬美元</div></div>
+    <div class="card g" style="padding:16px 24px;"><div class="k">每年成本</div><div class="v grn" style="font-size:42px;">約 40 萬台幣</div></div>
+  </div>
+  <div class="eyebrow" style="margin:.46.1px 0 0;">身故保險金（萬美元）與淨倍數</div>
+  <svg viewBox="0 0 1000 500" class="chart P"><line x1="0" x2="1000" y1="380" y2="380" stroke="#C9D3DC" stroke-width="2"/><rect x="49" y="220" width="102" height="160" rx="5" class="gb" style="transition-delay:0.35s" fill="#0A7B5A"/><text x="100" y="208" font-size="36" font-weight="800" fill="#002B49" text-anchor="middle" class="bt" style="transition-delay:0.85s">330 萬</text><text x="100" y="412" font-size="30" font-weight="700" fill="#1B2B3A" text-anchor="middle">63 歲</text><text x="100" y="454" font-size="32" font-weight="800" fill="#0A7B5A" text-anchor="middle">淨 6.6 倍</text><rect x="249" y="157" width="102" height="223" rx="5" class="gb" style="transition-delay:0.48s" fill="#0A7B5A"/><text x="300" y="145" font-size="36" font-weight="800" fill="#002B49" text-anchor="middle" class="bt" style="transition-delay:0.98s">460 萬</text><text x="300" y="412" font-size="30" font-weight="700" fill="#1B2B3A" text-anchor="middle">74 歲</text><text x="300" y="454" font-size="32" font-weight="800" fill="#0A7B5A" text-anchor="middle">淨 9.5 倍</text><rect x="449" y="129" width="102" height="251" rx="5" class="gb" style="transition-delay:0.61s" fill="#0A7B5A"/><text x="500" y="117" font-size="36" font-weight="800" fill="#002B49" text-anchor="middle" class="bt" style="transition-delay:1.11s">518 萬</text><text x="500" y="412" font-size="30" font-weight="700" fill="#1B2B3A" text-anchor="middle">80 歲</text><text x="500" y="454" font-size="32" font-weight="800" fill="#0A7B5A" text-anchor="middle">淨 5.0 倍</text><text x="500" y="490" font-size="26" font-weight="800" fill="#0473EA" text-anchor="middle">原始 10.8 倍</text><rect x="649" y="105" width="102" height="275" rx="5" class="gb" style="transition-delay:0.74s" fill="#0A7B5A"/><text x="700" y="93" font-size="36" font-weight="800" fill="#002B49" text-anchor="middle" class="bt" style="transition-delay:1.24s">567 萬</text><text x="700" y="412" font-size="30" font-weight="700" fill="#1B2B3A" text-anchor="middle">85 歲</text><text x="700" y="454" font-size="32" font-weight="800" fill="#0A7B5A" text-anchor="middle">淨 5.5 倍</text><text x="700" y="490" font-size="26" font-weight="800" fill="#0473EA" text-anchor="middle">原始 11.8 倍</text><rect x="849" y="76" width="102" height="304" rx="5" class="gb" style="transition-delay:0.87s" fill="#0A7B5A"/><text x="900" y="64" font-size="36" font-weight="800" fill="#002B49" text-anchor="middle" class="bt" style="transition-delay:1.37s">627 萬</text><text x="900" y="412" font-size="30" font-weight="700" fill="#1B2B3A" text-anchor="middle">90 歲</text><text x="900" y="454" font-size="32" font-weight="800" fill="#0A7B5A" text-anchor="middle">淨 6.1 倍</text><text x="900" y="490" font-size="26" font-weight="800" fill="#0473EA" text-anchor="middle">原始 13.2 倍</text></svg>
+  <div class="foot" style="margin-top:.23.0px;">淨倍數＝（身故保險金 − 未還貸款 − 累計利息）÷ 您投入的本金。綠字依現行規定 75 歲還本，80 歲起本金計為 100 萬；<span class="blu">藍字為以原始本金 40 萬計、免還本的情況（利息持續支付）</span>。</div>
+</div><div class="pg">06</div></div></section>
+
+<section><div class="stage"><div class="wrap">
+  <div class="eyebrow">規劃二 ‧ 海外資金匯回</div>
+  <h2>子女當要保人，<b>保險金直接給孩子</b></h2>
+  <div class="flow">
+    <div class="n">海外資金<span>每年匯入子女帳戶</span></div><div class="a">→</div>
+    <div class="n">子女繳保費<span>要保人＝受益人＝子女</span></div><div class="a">→</div>
+    <div class="n">保險金<span>不計入遺產，也不受最低稅負限制</span></div>
+  </div>
+  <div class="law">保險法第 112 條：保險金額約定於被保險人死亡時給付於其所指定之受益人者，其金額不得作為被保險人之遺產。
+    <small>所得基本稅額條例第 12 條：只有「要保人與受益人不同」的壽險死亡給付才計入基本所得額（3,740 萬以下免計、另有 750 萬扣除額）。要保人＝受益人，不受這個限制。</small></div>
+  <table class="cmp" style="margin-top:7.7px;">
+    <tr><th></th><th>方案 A</th><th>方案 B</th></tr>
+    <tr><td>年繳保費</td><td>550 萬</td><td>1,100 萬</td></tr>
+    <tr><td>總繳保費</td><td>6 年共 3,300 萬</td><td>3 年共 3,300 萬</td></tr>
+    <tr><td>假設 85 歲身故，保險金</td><td class="grn">1.02 億</td><td class="grn">1.12 億</td></tr>
+    <tr class="hl"><td>為總繳的</td><td class="grn">3.1 倍</td><td class="grn">3.4 倍</td></tr>
+  </table>
+  <div class="foot">國稅局核課期間：7 年（稅捐稽徵法第 21 條）。金額為新臺幣，匯率 33。</div>
+</div><div class="pg">07</div></div></section>
+
+<section><div class="stage"><div class="wrap">
+  <div class="eyebrow">規劃三 ‧ 假設可運用資金 500 萬美元</div>
+  <h2>本金放進保單後，用質押把資金找回來，<br><b>再多創造 328 萬配息</b></h2>
+  <div class="row" style="align-items:center;">
+    <div style="flex:1.2;"><svg viewBox="0 0 700 380" class="chart m"><line x1="0" x2="700" y1="300" y2="300" stroke="#C9D3DC" stroke-width="2"/><rect x="124" y="148" width="102" height="152" rx="5" class="gb" style="transition-delay:0.35s" fill="#8FA3B4"/><text x="175" y="136" font-size="36" font-weight="800" fill="#002B49" text-anchor="middle" class="bt" style="transition-delay:0.85s">759 萬</text><text x="175" y="332" font-size="28" font-weight="700" fill="#1B2B3A" text-anchor="middle">不借</text><rect x="474" y="83" width="102" height="217" rx="5" class="gb" style="transition-delay:0.48s" fill="#0A7B5A"/><text x="525" y="71" font-size="36" font-weight="800" fill="#002B49" text-anchor="middle" class="bt" style="transition-delay:0.98s">1,087 萬</text><text x="525" y="332" font-size="28" font-weight="700" fill="#1B2B3A" text-anchor="middle">借一層</text></svg></div>
+    <div class="sm" style="flex:1;display:flex;flex-direction:column;gap:12px;">
+      <div class="card g"><div class="k">借回的資金</div><div class="v grn">1.09 億</div><div class="d">460 萬美元配息資產，借 8 成再打 9 折</div></div>
+      <div class="card"><div class="k">自有資金報酬</div><div class="v">5% → 7.2%</div></div>
+      <div class="card n"><div class="k">新部位也質押，可承受跌幅</div><div class="v">約 45%</div></div>
+    </div>
+  </div>
+  <div class="foot">40 萬美元放入保單，其餘 460 萬美元（約 1.52 億台幣）為配息資產；配息率 5%、借款利率 2%，借款買入同類資產並回質押。可承受跌幅以 85%×9 折＝76.5% 上限計。</div>
+</div><div class="pg">08</div></div></section>
+
+<section><div class="stage"><div class="wrap">
+  <div class="eyebrow">規劃三 ‧ 可以借幾層</div>
+  <table class="cmp lay">
+    <tr><th>層數</th><th>擔保品</th><th>累計借款</th><th>借款成數</th><th>年淨收益</th><th>自有資金報酬</th><th>可承受跌幅</th></tr>
+    <tr><td>不借</td><td>1.52 億</td><td>0.00 億</td><td>0%</td><td>759 萬</td><td>5.0%</td><td class="">—</td></tr><tr class="hl"><td>第 1 層</td><td>2.61 億</td><td>1.09 億</td><td>42%</td><td>1,087 萬</td><td>7.2%</td><td class="">45%</td></tr><tr><td>第 2 層</td><td>3.40 億</td><td>1.88 億</td><td>55%</td><td>1,323 萬</td><td>8.7%</td><td class="">28%</td></tr><tr><td>第 3 層</td><td>3.96 億</td><td>2.45 億</td><td>62%</td><td>1,493 萬</td><td>9.8%</td><td class="red">19%</td></tr><tr><td>第 4 層</td><td>4.37 億</td><td>2.85 億</td><td>65%</td><td>1,615 萬</td><td>10.6%</td><td class="red">15%</td></tr><tr><td>第 5 層</td><td>4.67 億</td><td>3.15 億</td><td>67%</td><td>1,703 萬</td><td>11.2%</td><td class="red">12%</td></tr><tr><td>無限層（極限）</td><td>5.42 億</td><td>3.90 億</td><td>72%</td><td>1,930 萬</td><td>12.7%</td><td class="red">6%</td></tr>
+  </table>
+  <div class="foot">每層借款＝上一層新買入部位 × 80% × 9 折（72%）。可承受跌幅以借款上限 85% × 9 折＝76.5% 計算；實際追繳門檻以銀行規定為準。金額為新臺幣，匯率 33。</div>
+</div><div class="pg">09</div></div></section>
+
+<section><div class="stage"><div class="wrap">
+  <div class="eyebrow">未規劃 vs 規劃後 ‧ 假設可運用資金 500 萬美元</div>
+  <table class="cmp tot">
+    <colgroup><col style="width:25%"><col style="width:15%"><col style="width:16%"><col style="width:22%"><col style="width:22%"></colgroup>
+    <tr><th></th><th>未規劃</th><th></th><th>規劃後・借一層</th><th>規劃後・借兩層</th></tr>
+    <tr><td>借款金額</td><td>—</td><td></td><td>1.29 億</td><td>2.08 億</td></tr>
+    <tr><td>配息資產</td><td>1.65 億</td><td></td><td>2.61 億</td><td>3.40 億</td></tr>
+    <tr class="hl"><td>每年淨現金流</td><td>825 萬</td><td><span class="save">多 222／458 萬</span></td><td class="grn">1,047 萬</td><td class="grn">1,283 萬</td></tr>
+    <tr><td>可承受跌幅</td><td>—</td><td></td><td>約 45%</td><td>約 28%</td></tr>
+    <tr><td>遺產稅（今天）</td><td>8,709 萬</td><td><span class="save">省下 1,320 萬</span></td><td class="grn">7,389 萬</td><td class="grn">7,389 萬</td></tr>
+    <tr><td>遺產稅（85 歲）</td><td class="red">2.16 億</td><td><span class="save">省下 3,020 萬</span></td><td class="grn">1.86 億</td><td class="grn">1.86 億</td></tr>
+    <tr><td>理賠金（85 歲）</td><td>0</td><td></td><td>2.89 億</td><td>2.89 億</td></tr>
+    <tr class="hl"><td>覆蓋率（85 歲）</td><td class="red">0%</td><td></td><td class="grn">156%</td><td class="grn">156%</td></tr>
+  </table>
+  <div class="foot">金額為新臺幣，匯率 33。借款金額＝保費融資 60 萬美元＋配息資產質押（借 8 成打 9 折），利率 2%；保費融資利息支付至 75 歲還本。85 歲為 28 年後，遺產稅以資產年成長 3% 估算。理賠金＝保費融資保單＋方案 A，為假設中分紅估算；選方案 B 為 2.99 億、覆蓋率 161%。</div>
+</div><div class="pg">10</div></div></section>
+
+<section><div class="stage"><div class="wrap">
+  <div class="eyebrow">重要聲明</div>
+  <p class="mute" style="font-size:17px;line-height:1.8;">本簡報為傳承規劃之觀念說明與估算，不構成任何商品之要約、招攬或稅務、法律意見。稅額依 2027 年 1 月 1 日起適用之遺產及贈與稅免稅額、扣除額及累進稅率，以遺產總額 5 億元、可運用資金 500 萬美元、資產年成長 3%、匯率 1 美元兌 33 元等簡化假設估算；實際應納稅額及保險給付之稅務認定，以稽徵機關個案核定為準。保險金額為假設中分紅情境之估算，實際以保單條款為準。融資成數、利率及還款條件依銀行審核結果與市場狀況而定，可能調整。投資涉及市場、利率、信用及流動性風險，借款投資可能擴大損失並面臨追繳或處分擔保品。執行前請諮詢專業會計師或律師。</p>
+</div><div class="pg">11</div></div></section>
+
+
+<div class="prog" id="prog"></div>
+<script>
+(function(){
+  const secs=[...document.querySelectorAll('section')];
+  function fit(){ const s=Math.min(innerWidth/1366, innerHeight/768); document.documentElement.style.setProperty('--s', s); }
+  fit(); addEventListener('resize', fit);
+  const SEL='.eyebrow,h1,h2,.sub,.wrap > p,.huge,.legend,.card,.step,.arrow,.asset,.rate,.flow > *,.law,table tr,svg.chart,.foot';
+  secs.forEach(sec=>{ let i=0; sec.querySelectorAll(SEL).forEach(el=>{ if(el.closest('.card')&&el!==el.closest('.card')) return; el.classList.add('anim'); el.style.transitionDelay=(Math.min(i,14)*0.08)+'s'; i++; }); });
+  function countUp(el){ const raw=el.dataset.target; const dec=(raw.split('.')[1]||'').length; const tgt=parseFloat(raw.replace(/,/g,'')); const t0=performance.now(), D=1300;
+    function step(t){ const p=Math.min(1,(t-t0)/D), e=1-Math.pow(1-p,3), v=tgt*e; el.firstChild.nodeValue=v.toLocaleString('en-US',{minimumFractionDigits:dec,maximumFractionDigits:dec}); if(p<1) requestAnimationFrame(step); }
+    requestAnimationFrame(step); }
+  document.querySelectorAll('.cnt').forEach(el=>{ el.dataset.target=el.firstChild.nodeValue.trim(); });
+  const io=new IntersectionObserver(es=>{ es.forEach(e=>{ if(e.isIntersecting){ const sec=e.target; if(!sec.classList.contains('in')){ sec.classList.add('in'); sec.querySelectorAll('.cnt').forEach(countUp); } const k=secs.indexOf(sec); document.getElementById('prog').style.width=((k+1)/secs.length*100)+'%'; } }); },{threshold:0.55});
+  secs.forEach(x=>io.observe(x));
+  function go(d){ const y=scrollY; let k=secs.findIndex(x=>Math.abs(x.offsetTop-y)<innerHeight/2); k=Math.max(0,Math.min(secs.length-1,k+d)); secs[k].scrollIntoView({behavior:'smooth'}); }
+  addEventListener('keydown',e=>{
+    if(['ArrowDown','ArrowRight','PageDown',' ','Enter'].includes(e.key)){ e.preventDefault(); go(1); }
+    else if(['ArrowUp','ArrowLeft','PageUp','Backspace'].includes(e.key)){ e.preventDefault(); go(-1); }
+    else if(e.key==='Home'){ e.preventDefault(); secs[0].scrollIntoView({behavior:'smooth'}); }
+    else if(e.key==='End'){ e.preventDefault(); secs[secs.length-1].scrollIntoView({behavior:'smooth'}); }
+    else if(e.key==='f'||e.key==='F'){ if(!document.fullscreenElement) document.documentElement.requestFullscreen().catch(()=>{}); else document.exitFullscreen(); }
+  });
+})();
+</script>
+</body></html>
